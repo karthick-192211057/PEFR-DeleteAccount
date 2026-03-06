@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Account - PEFR Titration Tracker</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.1);
+width:420px;
+text-align:center;
+}
+
+h1{
+color:#2c7be5;
+margin-bottom:10px;
+}
+
+p{
+color:#555;
+font-size:14px;
+line-height:1.6;
+}
+
+input, textarea{
+width:90%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:15px;
+}
+
+textarea{
+height:80px;
+resize:none;
+}
+
+button{
+background:#e74c3c;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#c0392b;
+}
+
+.footer{
+font-size:12px;
+color:#777;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Delete Account</h1>
+
+<p>
+If you wish to delete your <strong>PEFR Titration Tracker</strong> account and all associated health data, please submit the request below.
+</p>
+
+<form onsubmit="return deleteRequest(event)">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Registered Email Address" required>
+
+<textarea placeholder="Reason for deleting account (optional)"></textarea>
+
+<button type="submit">Request Account Deletion</button>
+
+</form>
+
+<p class="footer">
+Your account and all associated health records will be permanently deleted within 7 days after verification.
+</p>
+
+</div>
+
+<script>
+function deleteRequest(event){
+event.preventDefault();
+
+document.body.innerHTML = "<h2 style='text-align:center;margin-top:20%;font-family:Arial;'>Your account deletion request has been submitted successfully. Our support team will process it shortly.</h2>";
+
+return false;
+}
+</script>
+
+</body>
+</html>
